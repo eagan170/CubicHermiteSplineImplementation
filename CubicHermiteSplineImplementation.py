@@ -3,8 +3,6 @@ import math
 from itertools import combinations_with_replacement
 from scipy.interpolate import CubicHermiteSpline, CubicSpline
 
-from iteratedFunctionInterpolation import cubic_spline
-
 # The logistic map equation and it's inverses
 
 def logisticMap(x,r=3.6):
